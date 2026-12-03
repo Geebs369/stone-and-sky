@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="A speculation lab for randomness, world events, and cosmic coincidences, with a clear split between what the record supports and where imagination takes the wheel.">
+  <title>The Signal Lab — Stone &amp; Sky</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+  <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.1"/>
+  <circle cx="24" cy="24" r="20.6" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.55"/>
+  <path d="M9 31.2 H39" fill="none" stroke="currentColor" stroke-width="1.05"/>
+  <path d="M16 31.2 V22 h3.6 V31.2 M28.4 31.2 V22 H32 V31.2 M19.6 22 V18.2 h8.8 V22 M19.6 22 h8.8"
+        fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="miter"/>
+  <polygon points="24,8 25.1,14.2 31.5,15.2 25.1,16.2 24,22.4 22.9,16.2 16.5,15.2 22.9,14.2" fill="currentColor"/>
+</svg>
+        <span class="brand-word">Stone &amp; Sky</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M5 7h14M5 12h14M5 17h14" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stone-and-stars.html">Stone &amp; Stars</a></li>
+          <li><a href="fire-from-above.html">Fire from Above</a></li>
+          <li><a href="ancient-echoes.html">Ancient Echoes</a></li>
+          <li><a href="signal-lab.html" aria-current="page">The Signal Lab</a></li>
+          <li><a href="the-great-play.html">The Great Play</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker">The five wings · IV</p>
+        <h1>The Signal Lab</h1>
+        <p class="lede">This is a speculation lab, not a detection desk. People have long wondered whether randomness—coins, radioactive decays, electronic noise—ever wavers when the human world or the sky does something large. The honest answer so far is that pattern-seeking is easy and proof is hard. What follows is a walk through the temptation, the tests, and the traps.</p>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-bottom: 0.4rem;">
+      <div class="sim" id="sim">
+        <h2>The Random-Walk Simulator</h2>
+        <p>Every load draws a fresh stream of pure chance: each step is a fair random draw, and the line is the running total, scaled to a z-score. Click the chart to drop a “world event” pin, or use a preset. Then run 100 random trials to see how often chance alone puts a spike beside your marked date.</p>
+        <div class="sim-controls">
+          <div class="sim-ctl"><label for="sim-n">Sample size <output id="sim-n-out" for="sim-n"></output></label><input id="sim-n" type="range" min="60" max="1000" value="300" step="10"></div>
+          <div class="sim-ctl"><label for="sim-thr">Spike threshold (z) <output id="sim-thr-out" for="sim-thr"></output></label><input id="sim-thr" type="range" min="1" max="4" value="2" step="0.1"></div>
+          <div class="sim-ctl"><label for="sim-win">Window around event <output id="sim-win-out" for="sim-win"></output></label><input id="sim-win" type="range" min="0" max="7" value="3" step="1"></div>
+        </div>
+        <div class="sim-buttons">
+          <button class="btn" type="button" id="sim-new">Fresh random walk</button>
+          <button class="btn ghost" type="button" id="sim-clear">Clear pins</button>
+          <span class="sep" aria-hidden="true"></span>
+          <button class="btn ghost" type="button" data-preset="storm">Solar storm</button>
+          <button class="btn ghost" type="button" data-preset="eclipse">Eclipse</button>
+          <button class="btn ghost" type="button" data-preset="news">Big news day</button>
+          <span class="sep" aria-hidden="true"></span>
+          <button class="btn run" type="button" id="sim-run">Run 100 random trials</button>
+        </div>
+        <div class="sim-canvas-wrap"><canvas id="sim-canvas" aria-label="Random walk chart with event pins"></canvas></div>
+        <p class="sim-readout" id="sim-readout" aria-live="polite"></p>
+        <p class="sim-probe" id="sim-probe"></p>
+        <div class="trials" id="sim-trials" hidden>
+          <div class="trial-tiles" id="sim-tiles" aria-hidden="true"></div>
+          <p id="sim-summary" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="live-card" id="live-instruments">
+        <p class="scrub-label">Live instruments · sister lab</p>
+        <h2>Want real measurements instead of a simulation?</h2>
+        <p>The simulator above is pure chance on purpose. If you would rather watch live hardware data and test it with strict statistics, the sister lab RealAether runs two instruments. They live there, not here, and they are built to be tested, not to flatter a hunch.</p>
+        <div class="live-links">
+          <a class="live-link" href="https://geebs369.github.io/realaether/crrd/" rel="noopener"><strong>Cosmic Ray Detector →</strong><span>Live counts from a cosmic-ray detector.</span></a>
+          <a class="live-link" href="https://geebs369.github.io/realaether/logger/" rel="noopener"><strong>Solar Wind &amp; Quake Logger →</strong><span>Logged solar-wind and earthquake data.</span></a>
+        </div>
+        <p class="live-note">These open on a separate site (RealAether). Stone &amp; Sky does not host or analyze their data.</p>
+      </div>
+    </section>
+
+    <section class="entries wrap">
+      <article class="entry" id="gcp">
+        <header class="entry-head">
+          <p class="entry-kicker">Thought experiment · networks of hardware random number generators</p>
+          <h2>Global consciousness, RNGs, and world events</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>Since the late 1990s, the Global Consciousness Project and related work have collected data from networks of hardware random number generators, looking for tiny deviations from chance during widely shared events. The physical devices and the public event lists are real. The statistical claim—that a global consciousness, or a coherent human response, leaves a measurable trace in the noise—is not accepted as demonstrated by mainstream science. Critics have pointed to issues of event selection, multiple comparisons, and the difficulty of defining a result before seeing the data.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>Suppose, even so, that minds or meaning can lean on matter at a distance, and that a world-spanning shock—an attack, a prayer, a funeral, a solar storm—would ripple through a field of random bits. The Signal Lab holds that as a question worth stating clearly, then testing in ways that could actually fail. A beautiful correlation is only the start of an argument.</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="entry" id="coincidences">
+        <header class="entry-head">
+          <p class="entry-kicker">Thought experiment · solar weather, cosmic rays, and news-shaped pattern-seeking</p>
+          <h2>Cosmic and solar coincidences</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>Solar flares, coronal mass ejections, and geomagnetic storms are real, measured, and sometimes disruptive to radio, power systems, and satellites. People also naturally notice clusters: a flare, a tense week in the news, a personal stroke of luck. Psychology and statistics have names for this—apophenia, confirmation bias, the look-elsewhere effect. A coincidence can be both sincerely noticed and still expected by chance once you count all the chances you gave yourself.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>The leap is to treat some of those coincidences as hints of a deeper coupling: solar-magnetic weather as a subtle clock for biology, mood, or history; or cosmic-ray showers as a roll of the dice that occasionally shows in human affairs. To honor the leap, we would have to say in advance what would count as a hit, and what would count as a miss.</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="entry" id="noise">
+        <header class="entry-head">
+          <p class="entry-kicker">Method · how a speculation lab stays honest</p>
+          <h2>Separating a real pattern from noise</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>The cleanest way to tell a real pattern from a tempting one is old-fashioned scientific hygiene: a hypothesis stated before the test, a window and a metric that cannot be quietly moved, a correction for the number of looks you took, a hold-out set of data, and a willingness to publish a null. Random sequences produce streaks, clusters, and “almost” alignments as a matter of course. The history of fringe measurement is full of signals that faded when those rules were applied.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>None of that forbids curiosity. The leap this lab is willing to take is only this: keep a notebook of odd coincidences, run them through tests that could actually falsify them, and let the ones that fail fall away without ceremony. Imagination is welcome. It does not get a vote in the arithmetic.</p>
+          </section>
+        </div>
+      </article>
+
+    </section>
+    <section class="wrap">
+      <div class="scorecard" id="scorecard">
+        <div class="sc-head">
+          <h2>Your Field Notebook</h2>
+          <button class="btn ghost score-clear" type="button">Clear notebook</button>
+        </div>
+        <p class="score-meta"></p>
+        <div class="score-tiles"></div>
+        <ul class="score-list"></ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-brand">Stone &amp; Sky</p>
+      <p>A speculative notebook. Grounded in what we know; open about where imagination takes the wheel. Not a scientific journal. Years of closest approach, construction, and composition are approximate unless a specific date is named.</p>
+      <p class="footer-note"><a href="signal-lab.html#scorecard">Your field notebook</a> · saved only in this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

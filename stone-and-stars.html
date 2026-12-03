@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="Monument–star alignments and the precession of the pole: Giza, Göbekli Tepe, Stonehenge, and Angkor Wat, each split between solid ground and the leap.">
+  <title>Stone &amp; Stars — Stone &amp; Sky</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="stars.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+  <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.1"/>
+  <circle cx="24" cy="24" r="20.6" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.55"/>
+  <path d="M9 31.2 H39" fill="none" stroke="currentColor" stroke-width="1.05"/>
+  <path d="M16 31.2 V22 h3.6 V31.2 M28.4 31.2 V22 H32 V31.2 M19.6 22 V18.2 h8.8 V22 M19.6 22 h8.8"
+        fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="miter"/>
+  <polygon points="24,8 25.1,14.2 31.5,15.2 25.1,16.2 24,22.4 22.9,16.2 16.5,15.2 22.9,14.2" fill="currentColor"/>
+</svg>
+        <span class="brand-word">Stone &amp; Sky</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M5 7h14M5 12h14M5 17h14" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stone-and-stars.html" aria-current="page">Stone &amp; Stars</a></li>
+          <li><a href="fire-from-above.html">Fire from Above</a></li>
+          <li><a href="ancient-echoes.html">Ancient Echoes</a></li>
+          <li><a href="signal-lab.html">The Signal Lab</a></li>
+          <li><a href="the-great-play.html">The Great Play</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker">The five wings · I</p>
+        <h1>Stone &amp; Stars</h1>
+        <p class="lede">Earth’s axis slowly traces a circle in the sky. Over a cycle of about 25,772 years, the north celestial pole wanders among the stars, and the equinoxes drift through the constellations. Builders who watched the horizon carefully could lock a monument to a sun or a star. What they meant by it—and how far we should read our own maps into their stone—is where the leap begins.</p>
+      </div>
+    </section>
+
+    <section class="wheel-section" id="wheel">
+      <div class="wrap">
+        <div class="wheel-card" id="sky-wheel">
+          <div class="wheel-figure">
+            <svg class="wheel-svg" viewBox="0 0 640 640" role="img" aria-label="Diagram of the north celestial pole’s path around the north ecliptic pole, with named pole-star eras marked and a pointer for the chosen year."></svg>
+            <p class="wheel-hint">Drag the gold handle around the circle, or use the slider.</p>
+          </div>
+          <div class="wheel-controls">
+            <h2>Precession Sky Wheel</h2>
+            <p>One full turn takes about 25,772 years. Drag the year and the pole pointer sweeps past the stars that have stood closest to the north celestial pole. The positions come from a simplified circular model, so treat dates as approximate.</p>
+            <div class="readouts" aria-live="polite">
+              <div class="ro"><span class="ro-label">Year</span><span class="year-readout"></span></div>
+              <div class="ro"><span class="ro-label">Pole star</span><span class="ro-main" id="wheel-pole-head"></span><span class="ro-sub" id="wheel-pole-text"></span></div>
+              <div class="ro"><span class="ro-label">Pole position (approx.)</span><span class="ro-main" id="wheel-coords"></span><span class="ro-sub">simplified model, J2000 frame</span></div>
+              <div class="ro"><span class="ro-label">Era</span><span class="ro-main" id="wheel-era"></span><span class="ro-sub" id="wheel-era-note"></span></div>
+            </div>
+            <label class="visually-hidden" for="wheel-year">Year</label>
+            <input id="wheel-year" type="range" min="-12000" max="13771" value="2026" step="1">
+            <div class="range-labels"><span>12,000 BCE</span><span>1 CE</span><span>13,771 CE</span></div>
+            <div class="presets" role="group" aria-label="Jump to a pole-star era"></div>
+            <button class="btn" type="button" id="wheel-play">Play the cycle</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="viz-section" id="sightline">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Monument Sightlines</h2>
+            <p>Four monuments seen from the ground, with a stylized horizon, the compass directions, and the sightlines people have discussed. Switch the sky between the builders’ era and today to see what moves and what does not.</p>
+          </div>
+        </div>
+        <div class="seg sight-tabs" id="sight-tabs" role="group" aria-label="Choose a monument">
+          <button type="button" aria-pressed="true">Giza</button>
+          <button type="button" aria-pressed="false">Göbekli Tepe</button>
+          <button type="button" aria-pressed="false">Stonehenge</button>
+          <button type="button" aria-pressed="false">Angkor Wat</button>
+        </div>
+        <div class="sight-card">
+          <div class="sight-figure">
+            <svg id="sight-svg" viewBox="0 0 800 440" role="img" aria-label="Stylized horizon panorama of the chosen monument with compass azimuths and documented or proposed sightlines."></svg>
+          </div>
+          <p class="swipe-hint">Swipe the horizon sideways to see all of it →</p>
+          <div class="sight-info" id="sight-info" aria-live="polite"></div>
+        </div>
+        <div class="seg" id="sight-mode" role="group" aria-label="Choose the sky" style="margin-top:0.8rem">
+          <button type="button" data-mode="builder" aria-pressed="true">Builder’s Era Sky</button>
+          <button type="button" data-mode="modern" aria-pressed="false">Modern Sky</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="entries wrap">
+      <article class="entry" id="giza">
+        <header class="entry-head">
+          <p class="entry-kicker">Egypt · c. 2560 BCE</p>
+          <h2>Giza Plateau, true north, and Orion</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>The Great Pyramid of Khufu, built around 2560 BCE in the Fourth Dynasty, is aligned to true north within a few arcminutes—an accuracy that still impresses surveyors. Its internal shafts have been carefully measured; some researchers have argued that two of them were aimed toward notable stars of that age, including stars in Orion and near the north celestial pole. Other explanations, such as ritual or ventilation purposes, have also been proposed, and the pointing claim remains debated. The Egyptians knew the stars well; the god Sah is widely associated with Orion.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>What if the three pyramids of Giza were laid out as a map of Orion’s Belt, and the slight offset in their plan is not a mistake but a match to the Belt itself? In the most ambitious version of this idea, the arrangement encodes a much earlier sky—around 10,500 BCE—when Orion stood lower in the south and, in a related leap, the Sphinx faced a vernal equinox in Leo. That date is well beyond what Egyptology accepts for Giza itself. It is a story about memory, not a measured construction date.</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="entry" id="gobekli">
+        <header class="entry-head">
+          <p class="entry-kicker">Southeastern Anatolia · c. 9600 BCE</p>
+          <h2>Göbekli Tepe, the Vulture Stone, and Deneb</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>Göbekli Tepe is a Pre-Pottery Neolithic ceremonial site. Its earliest monumental enclosures date to about 9600 BCE, with T-shaped pillars carved with animals and abstract signs. Pillar 43, often called the Vulture Stone, bears a vulture, a scorpion, a headless human figure, and a disc-like shape, among other carvings. Some enclosures appear to have preferred orientations; whether those orientations are astronomical—and if so, to which stars—is still argued.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>Read the Vulture Stone as a memorial sky-map, and the disc becomes a bolide, the animals become constellations, and the date some researchers derive lands near the opening of the Younger Dryas. Another leap points the site toward Deneb and a Cygnus-as-vulture figure, in an age when that region of the sky stood closer to the pole than it does now. These are imaginative readings of real carvings. They are not a consensus translation of the stone.</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="entry" id="stonehenge">
+        <header class="entry-head">
+          <p class="entry-kicker">Wiltshire · sarsen circle c. 2500 BCE</p>
+          <h2>Stonehenge and the solstices</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>Stonehenge was built in stages. The great sarsen circle and trilithons belong to around 2500 BCE, with earlier earthwork and timber phases reaching back toward 3000 BCE. The principal axis of the completed monument aligns with summer-solstice sunrise and winter-solstice sunset on the local horizon. There is also serious work on lunar standstills and the station-stone rectangle. This is one of the clearest solar alignments in European prehistory.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>From that solid solar lock, imagination often reaches farther: a wider prehistoric web of solstice-aligned sites, a ritual calendar tied to precession, or a memory of a sky that had recently changed. The leap is not the solstice itself—the stones really do face the sun—but the story that Stonehenge is a single sentence in a much older, world-spanning sky language.</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="entry" id="angkor">
+        <header class="entry-head">
+          <p class="entry-kicker">Khmer Empire · c. 1150 CE</p>
+          <h2>Angkor Wat, the equinoxes, and Draco</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>Angkor Wat was begun in the early twelfth century CE under Suryavarman II (the main construction is often summarized around 1150 CE). The temple-mountain is unusually oriented to the west, and it is carefully set out as a vast symbolic plan of Mount Meru and the surrounding oceans. From the western causeway, the sun at the equinoxes rises over the central tower—a well-observed solar alignment. Scholarly work has also traced calendrical and lunar numbers in the temple’s measurements, though not every proposed count is agreed.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>Step back from the temple to the whole Angkor region, and some writers have seen the scatter of temple-mountains as a terrestrial map of the constellation Draco, analogous to Giza and Orion, perhaps preserving a sky from around 10,500 BCE. That reading is a long leap from the twelfth-century Hindu-Buddhist monument we can actually date. It asks us to treat a medieval sacred landscape as the late copy of a lost star chart.</p>
+          </section>
+        </div>
+      </article>
+
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-brand">Stone &amp; Sky</p>
+      <p>A speculative notebook. Grounded in what we know; open about where imagination takes the wheel. Not a scientific journal. Years of closest approach, construction, and composition are approximate unless a specific date is named.</p>
+      <p class="footer-note"><a href="signal-lab.html#scorecard">Your field notebook</a> · saved only in this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>
