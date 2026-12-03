@@ -1737,12 +1737,35 @@ body:has(#novelty-dial) .page-hero { padding-top: 1.5rem; padding-bottom: 0.75re
 .ic-two .panel { border: 1px solid var(--line); border-radius: 10px; }
 .lab-fine { font-size: 0.78rem; color: var(--ink-dim); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.labs-bar { padding: 0 0 1.6rem; }
-.labs-row { display: grid; gap: 0.6rem; }
-.labs-row a { display: block; text-decoration: none; padding: 0.8rem 1rem; border: 1px solid var(--line-strong); border-radius: 12px; background: linear-gradient(135deg, rgba(212,180,106,0.12), rgba(16,23,32,0.8)); color: var(--ink-muted); }
-.labs-row a:hover { border-color: var(--gold); }
-.labs-row strong { display: block; font-family: var(--font-display); letter-spacing: 0.1em; color: var(--gold-bright); font-size: 0.82rem; margin-bottom: 0.2rem; }
-.labs-row span { font-size: 0.9rem; }
+.hero { padding-bottom: 2.1rem; }
+.labs-bar { padding: 0 0 2.2rem; position: relative; z-index: 1; }
+.labs-bar .lab-kicker { text-align: center; font-size: 0.68rem; letter-spacing: 0.2em; margin: 0 0 0.9rem; color: var(--gold-bright); }
+.labs-row { display: grid; gap: 0.7rem; }
+.labs-row a {
+  display: flex; flex-direction: column; gap: 0.4rem;
+  text-decoration: none; padding: 1.05rem 1.1rem 1rem;
+  border: 1px solid var(--gold); border-radius: 12px;
+  background: linear-gradient(165deg, rgba(232, 213, 163, 0.18) 0%, rgba(16, 23, 32, 0.94) 58%);
+  box-shadow: 0 0 0 1px rgba(212, 180, 106, 0.2), 0 10px 28px rgba(0, 0, 0, 0.35);
+  color: var(--ink-muted); min-height: 7.1rem;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s, color 0.2s;
+}
+.labs-row a:hover, .labs-row a:focus-visible {
+  border-color: var(--gold-bright); color: var(--ink);
+  box-shadow: 0 0 0 1px rgba(232, 213, 163, 0.5), 0 0 28px rgba(212, 180, 106, 0.25);
+  transform: translateY(-2px); outline: none;
+}
+.labs-row .lab-ico { width: 1.75rem; height: 1.75rem; color: var(--gold); flex: 0 0 auto; }
+.labs-row strong {
+  display: block; font-family: var(--font-display); letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--gold-bright); font-size: 0.86rem;
+  font-weight: 600; margin: 0 0 0.25rem;
+}
+.labs-row span { display: block; font-size: 0.96rem; line-height: 1.35; color: inherit; }
+@media (max-width: 880px) {
+  .labs-row a { flex-direction: row; align-items: flex-start; gap: 0.8rem; min-height: 0; padding: 0.85rem 0.95rem; }
+  .labs-row .lab-ico { margin-top: 0.12rem; }
+}
 @media (min-width: 881px) {
   .lab-card:not(.ic-card) { grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 1fr); }
   .labs-row { grid-template-columns: repeat(3, 1fr); }
