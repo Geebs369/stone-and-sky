@@ -27,6 +27,7 @@ Static HTML/CSS/vanilla JS, no build step. Scripts: `app.js` (shared model, dial
 - **Home:** hero starfield canvas, Deep-Time Scrubber (12,000 BCE–2500 CE) with era presets, Draw a Leap card.
 - **Equinox & Streams:** clickable 12-zodiac explorer with a vernal-equinox dawn horizon, meteor-stream orbit paths, monument map, IAU vs equal 30° toggle, year jump, and Great Year sweep.
 - **Stone & Stars:** Precession Sky Wheel with the Precession Clock panel (zodiac age, tilt and day-length notes), Monument Sightlines (Giza, Göbekli Tepe, Stonehenge, Angkor Wat; builder's vs modern sky).
+- **Interactive labs:** Build Your Own Megalith (`stone-and-stars.html#megalith-builder`, `megalith.js`) and Ice-Core Climate & Sea Level vs. Precession (`fire-from-above.html#ice-core-pulse`, `icecore.js`).
 - **Fire from Above:** Orbit Map (JPL elements), NEO Close-Approach Tracker, Parent Body scale graphic.
 - **Ancient Echoes:** Myth Map with motif arcs and motif filters.
 - **Signal Lab:** random-walk simulator with 100-trial test, Field Notebook scorecard, link card to the RealAether sister lab.

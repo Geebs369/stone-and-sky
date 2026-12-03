@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
   <script defer src="stars.js"></script>
+  <script defer src="megalith.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -103,6 +104,40 @@
         <div class="seg" id="sight-mode" role="group" aria-label="Choose the sky" style="margin-top:0.8rem">
           <button type="button" data-mode="builder" aria-pressed="true">Builder’s Era Sky</button>
           <button type="button" data-mode="modern" aria-pressed="false">Modern Sky</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="viz-section lab-section" id="megalith-builder">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="lab-kicker">Interactive Lab</p>
+            <h2>Build Your Own Megalith</h2>
+            <p>Pick a latitude and a builder’s era, choose a sky event, then drag the stone passage around the horizon ring until the beam lights it. Obliquity comes from the Laskar et al. (1986) polynomial, and azimuths from cos A = (sin δ − sin φ sin h) / (cos φ cos h), with 0.5° of refraction and the Sun’s or Moon’s semi-diameter built in. The Moon’s parallax is ignored, and the horizon is a flat ring that you can raise.</p>
+          </div>
+        </div>
+        <div class="lab-card">
+          <div class="lab-fig">
+            <svg id="mb-svg" viewBox="0 0 600 600" tabindex="0" role="img" aria-label="Horizon ring with a rotatable stone passage and heel stone. Drag, or use the arrow keys, to set its azimuth."></svg>
+            <p class="swipe-hint" style="display:block">Drag on the ring to turn the passage · arrow keys fine-tune · north is up</p>
+            <p class="sr-only" id="mb-sr" aria-live="polite"></p>
+          </div>
+          <div class="lab-ctl">
+            <div class="lab-row"><span class="lab-label">Site latitude</span><div class="presets" id="mb-presets"></div></div>
+            <div class="lab-row"><label class="lab-label" for="mb-lat">Latitude <output id="mb-lat-out"></output></label><input id="mb-lat" type="range" min="-60" max="65" step="0.01" value="51.18"></div>
+            <div class="lab-row"><label class="lab-label" for="mb-year">Builder’s era <output id="mb-year-out"></output></label><input id="mb-year" type="range" min="-10000" max="2026" step="1" value="-2500"></div>
+            <div class="lab-row"><label class="lab-label" for="mb-hor">Horizon elevation <output id="mb-hor-out"></output></label><input id="mb-hor" type="range" min="0" max="10" step="0.1" value="0"></div>
+            <div class="lab-row"><label class="lab-label" for="mb-event">Target celestial event</label><select id="mb-event"></select>
+              <div class="seg" id="mb-rs" role="group" aria-label="Rise or set" style="margin-top:0.5rem"><button type="button" data-rs="rise" aria-pressed="true">Rise</button><button type="button" data-rs="set" aria-pressed="false">Set</button></div></div>
+            <div class="lab-row"><label class="lab-label" for="mb-az">Passage azimuth <output id="mb-az-out"></output></label><input id="mb-az" type="range" min="0" max="360" step="0.1" value="49"><button type="button" class="btn ghost" id="mb-snap" style="margin-top:0.4rem">Snap to target</button></div>
+            <div class="mb-badge" id="mb-badge"></div>
+            <dl class="mb-readout" id="mb-readout"></dl>
+          </div>
+        </div>
+        <div class="entry lab-callout">
+          <section class="panel solid"><h3>Solid ground</h3><p>Earth’s tilt really has drifted from about 24.2° (8000 BCE) to 23.44° today, moving the solstice sunrise by a degree or two over the Holocene. Lunar standstills recur every 18.6 years and are tied to real sites such as Callanish and Chimney Rock. Horizon relief and elevation change the azimuth as much as the era does, so serious studies measure the actual skyline.</p></section>
+          <section class="panel leap"><h3>The leap</h3><p>Alignment hunting. Test dozens of stone pairs against fourteen sun and moon targets and some will land within a degree or two by chance. Without a documented intent, a dated construction and a skyline that has been surveyed, a lock on this sandbox is a coincidence, not a discovery.</p></section>
         </div>
       </div>
     </section>

@@ -11,6 +11,7 @@
   <script defer src="app.js"></script>
   <script defer src="fire.js"></script>
   <script defer src="neo.js"></script>
+  <script defer src="icecore.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
@@ -119,6 +120,38 @@
         <div class="scale-card">
           <div id="scale-wrap"></div>
           <p id="scale-note" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="viz-section lab-section" id="ice-core-pulse">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="lab-kicker">Interactive Lab</p>
+            <h2>Ice-Core Climate &amp; Sea Level vs. Precession</h2>
+            <p>Drag across 20,000 BCE to today. The two curves are smoothed, representative reconstructions drawn from published anchors: the Greenland GISP2 / NGRIP temperature record (Alley 2000) and the eustatic sea-level rise from Lambeck et al. and the Fairbanks coral record. They are not raw data. The colored bar is the IAU vernal-equinox constellation. Click a numbered pin for the evidence and the speculation. Linked: <a href="equinox-streams.html">Equinox &amp; Streams</a>.</p>
+          </div>
+        </div>
+        <div class="lab-card ic-card">
+          <div class="ic-readout">
+            <div><dt>Year</dt><dd id="ic-yr"></dd></div><div><dt>Greenland ΔT</dt><dd id="ic-dt"></dd></div><div><dt>Sea level</dt><dd id="ic-sl"></dd></div><div><dt>Equinox in</dt><dd id="ic-con"></dd></div><div><dt>Obliquity</dt><dd id="ic-ob"></dd></div>
+          </div>
+          <div class="ic-scroll"><svg id="ic-svg" viewBox="0 0 900 520" role="img" aria-label="Chart of Greenland temperature and global sea level from 20,000 BCE to today, with zodiac age bands and clickable event pins."></svg></div>
+          <label class="lab-label" for="ic-slider">Time scrubber</label>
+          <input id="ic-slider" type="range" min="-20000" max="2026" step="10" value="-9600">
+          <div class="seg" id="ic-layers" role="group" aria-label="Chart layers">
+            <button type="button" data-l="temp" aria-pressed="true">Greenland ice-core temp</button>
+            <button type="button" data-l="sea" aria-pressed="true">Global sea level</button>
+            <button type="button" data-l="ins" aria-pressed="false">Milankovitch summer insolation</button>
+            <button type="button" data-l="pins" aria-pressed="true">Event pins</button>
+          </div>
+          <div class="ic-eventcard" id="ic-card" aria-live="polite" hidden></div>
+          <p class="lab-fine">Sources: Alley 2000 (GISP2); NGRIP members 2004; Lambeck et al. 2014; Fairbanks 1989; Deschamps et al. 2012. Obliquity: Laskar et al. 1986. The insolation overlay is a schematic obliquity-plus-precession estimate, not a full Berger–Loutre solution. Pin dates are approximate.</p>
+        </div>
+        <div class="entry lab-callout">
+          <section class="panel solid"><h3>Solid ground</h3><p>Orbital pacing (Milankovitch cycles) set the stage for deglaciation. Then meltwater pulses reshaped coastlines within lifetimes: tens of metres of rise, with continental shelves drowned and coasts retreating kilometres. People lived through that. The Younger Dryas and the 8.2 ka event are real abrupt climate swings in the ice record.</p></section>
+          <section class="panel leap"><h3>The leap</h3><p>That the flooding erased a lost, globally advanced ice-age civilization, or that the precession age on the equinox steered the climate. The equinox constellation is a calendar label and does not drive climate. No drowned city has been found, and the shelves that have been surveyed hold ordinary hunter-gatherer sites.</p></section>
         </div>
       </div>
     </section>
