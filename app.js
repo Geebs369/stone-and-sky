@@ -267,7 +267,9 @@
     ["lila", "Līlā and the dream of any life", "the-great-play.html"],
     ["cave", "Caves, contraction, and mind", "the-great-play.html"],
     ["garbled-memory", "Garbled human memory, not ancient aliens", "the-great-play.html"],
-    ["ai-mirror", "The Mirror We Built", "the-great-play.html"]
+    ["ai-mirror", "The Mirror We Built", "the-great-play.html"],
+    ["two-precessions", "Two clocks in the sky", "equinox-streams.html"],
+    ["dates-disagree", "Why the years keep shifting", "equinox-streams.html"]
   ];
   const REACTIONS = [["intriguing", "Intriguing"], ["leap", "Wild Leap"], ["noise", "Pure Noise"]];
   const KEY = "sns-notebook-v1";
@@ -313,7 +315,7 @@
         return '<div class="score-tile score-' + r[0] + '"><span class="score-num">' + counts[r[0]] + '</span><span class="score-name">' + r[1] + "</span></div>";
       }).join("");
       meta.textContent = total === 0
-        ? "Nothing marked yet. Open any entry on the five wings and tap a reaction. Your notebook stays on this device."
+        ? "Nothing marked yet. Open any entry on the six wings and tap a reaction. Your notebook stays on this device."
         : total + " of " + REG.length + " entries marked. Stored only in this browser.";
       list.innerHTML = REG.filter(function (r) { return all[r[0]]; }).map(function (r) {
         const rx = REACTIONS.filter(function (x) { return x[0] === all[r[0]]; })[0];

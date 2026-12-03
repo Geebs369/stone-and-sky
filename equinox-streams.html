@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <meta name="description" content="The years each zodiac constellation stands on the eastern horizon at the vernal equinox, paired with meteor streams and associated monuments, split between IAU boundaries and equal 30° ages, and between Solid Ground and The Leap.">
+  <title>Equinox &amp; Streams — Stone &amp; Sky</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <script defer src="equinox.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+  <circle cx="24" cy="24" r="22.5" fill="none" stroke="currentColor" stroke-width="1.1"/>
+  <circle cx="24" cy="24" r="20.6" fill="none" stroke="currentColor" stroke-width="0.4" opacity="0.55"/>
+  <path d="M9 31.2 H39" fill="none" stroke="currentColor" stroke-width="1.05"/>
+  <path d="M16 31.2 V22 h3.6 V31.2 M28.4 31.2 V22 H32 V31.2 M19.6 22 V18.2 h8.8 V22 M19.6 22 h8.8"
+        fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="miter"/>
+  <polygon points="24,8 25.1,14.2 31.5,15.2 25.1,16.2 24,22.4 22.9,16.2 16.5,15.2 22.9,14.2" fill="currentColor"/>
+</svg>
+        <span class="brand-word">Stone &amp; Sky</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M5 7h14M5 12h14M5 17h14" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stone-and-stars.html">Stone &amp; Stars</a></li>
+          <li><a href="equinox-streams.html" aria-current="page">Equinox &amp; Streams</a></li>
+          <li><a href="fire-from-above.html">Fire from Above</a></li>
+          <li><a href="ancient-echoes.html">Ancient Echoes</a></li>
+          <li><a href="signal-lab.html">The Signal Lab</a></li>
+          <li><a href="the-great-play.html">The Great Play</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="kicker">The six wings · II</p>
+        <h1>Equinox &amp; Streams</h1>
+        <p class="lede">At the March equinox the Sun rises due east. The constellation standing on that eastern horizon—behind the glare—drifts slowly westward over a Great Year of about 25,772 years. This wing maps those years two ways: the real, unequal IAU constellation boundaries, and the tidy equal 30° “ages” of popular charts. Beside each era we set the meteor streams that radiate from that constellation today, and, separately, the much shorter nodal clocks that decide when a stream actually crosses Earth’s path. The first pairing is a map of direction. The second is a question about time.</p>
+      </div>
+    </section>
+
+    <section class="viz-section" id="explorer">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Eastern Horizon &amp; Great Year Explorer</h2>
+            <p>Click a zodiac symbol to set the age. The dawn horizon, the meteor-stream orbit, and the monument map all follow. Switch IAU boundaries against equal 30° ages, type a year, or sweep one Great Year.</p>
+          </div>
+        </div>
+
+        <div class="eq-card" id="eq-explorer">
+          <div class="eq-glyphs" id="eq-glyphs" role="group" aria-label="Choose a zodiac constellation"></div>
+
+          <div class="eq-toolbar">
+            <div class="seg" id="eq-mode" role="group" aria-label="Choose a dating system">
+              <button type="button" data-mode="iau" aria-pressed="true">IAU boundaries</button>
+              <button type="button" data-mode="equal" aria-pressed="false">Equal 30° ages</button>
+            </div>
+            <form class="eq-jump" id="eq-jump" action="#">
+              <label for="eq-year-input">What’s in your sky?</label>
+              <div class="eq-jump-row">
+                <input id="eq-year-input" type="text" inputmode="text" autocomplete="off" placeholder="2026, −9600, or 9600 BCE" aria-describedby="eq-jump-status">
+                <button class="btn" type="submit">Show this year</button>
+              </div>
+              <p class="eq-jump-status" id="eq-jump-status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="eq-stage">
+            <div class="eq-visuals">
+              <figure class="eq-fig">
+                <figcaption>Vernal-equinox dawn, looking east</figcaption>
+                <svg id="eq-horizon" viewBox="0 0 800 340" role="img" aria-label="Stylized eastern horizon just before vernal-equinox sunrise, with the selected constellation rising due east."></svg>
+              </figure>
+              <figure class="eq-fig">
+                <figcaption>Meteor-stream path, seen from above the ecliptic</figcaption>
+                <svg id="eq-orbit" viewBox="0 0 640 640" role="img" aria-label="Heliocentric map of Earth’s orbit and the selected meteor stream’s path, with Earth-crossing nodes marked."></svg>
+                <div class="eq-orbit-ctl">
+                  <div class="seg" id="eq-earth-mode" role="group" aria-label="Place Earth on the orbit map">
+                    <button type="button" data-earth="equinox" aria-pressed="true">Earth on March 20</button>
+                    <button type="button" data-earth="peak" aria-pressed="false">Earth at peak shower</button>
+                  </div>
+                </div>
+              </figure>
+              <figure class="eq-fig eq-fig-map">
+                <figcaption>Associated monuments and sky-lore anchors</figcaption>
+                <svg id="eq-map" viewBox="0 0 900 460" role="img" aria-label="Stylized world map with pins for monuments and sky-lore sites associated with the selected age."></svg>
+              </figure>
+            </div>
+            <div class="eq-side" id="eq-side" aria-live="polite"></div>
+          </div>
+
+          <div class="eq-controls">
+            <div class="eq-wheel-row">
+              <svg id="eq-wheel" class="eq-wheel" viewBox="0 0 420 420" role="img" aria-label="Great Year wheel of the twelve zodiac ages. Click a sector to select it."></svg>
+              <div class="eq-slide">
+                <label class="visually-hidden" for="eq-year">Year along the Great Year</label>
+                <input id="eq-year" type="range" min="-14000" max="16000" value="2026" step="1">
+                <div class="range-labels"><span>14,000 BCE</span><span>Now</span><span>16,000 CE</span></div>
+                <div class="eq-play-row">
+                  <button class="btn" type="button" id="eq-play">Sweep the Great Year</button>
+                  <p class="eq-play-hint" id="eq-play-hint">Plays one precession turn, from the Age of Leo through the next Age of Virgo.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="scroll-hint">Years use the same 25,772-year period and IAU ecliptic longitudes as the Precession Clock on <a href="stone-and-stars.html#wheel">Stone &amp; Stars</a>. Treat them as good to a few decades. Parent-body orbits are rounded NASA/JPL elements. The orbit map of five major streams, and the live close-approach tracker, live on <a href="fire-from-above.html#orbit-map">Fire from Above</a>.</p>
+      </div>
+    </section>
+
+    <section class="viz-section" id="table">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Twelve-Age Master Table</h2>
+            <p>One Great Year in precession order, starting at Leo. IAU spans are unequal; equal 30° ages are 2,148 years each, anchored so they share the IAU Aries–Pisces cusp. Click a row to open that age above. Ophiuchus, which also crosses the ecliptic, is noted under IAU dating.</p>
+          </div>
+        </div>
+        <div class="eq-table-wrap" tabindex="0">
+          <table class="eq-table" id="eq-table">
+            <thead>
+              <tr>
+                <th scope="col">Age</th>
+                <th scope="col">IAU years</th>
+                <th scope="col">IAU span</th>
+                <th scope="col">Equal 30° years</th>
+                <th scope="col">Zodiac-radiant stream</th>
+                <th scope="col">Parent</th>
+                <th scope="col">Peak</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="eq-table-note" id="eq-table-note"></p>
+      </div>
+    </section>
+
+    <section class="entries wrap">
+      <article class="entry" id="two-precessions">
+        <header class="entry-head">
+          <p class="entry-kicker">Axial precession · ~25,772 years &nbsp;·&nbsp; Nodal precession · ~2,000–6,000 years</p>
+          <h2>Two clocks in the sky</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>Earth’s axis wobbles like a slowing top. One turn takes about 25,772 years (a precession of roughly 50.29 arcseconds per year). That motion carries the vernal equinox westward along the ecliptic, so a different constellation stands behind the March sunrise in each long age. It is the same motion that sends the north celestial pole wandering from Thuban to Polaris and on toward Errai—the clock drawn on <a href="stone-and-stars.html#wheel">Stone &amp; Stars</a>.</p>
+            <p>Meteoroid streams keep a different time. Dust and larger debris left by a comet or “rock comet” still orbit the Sun, but Jupiter steadily turns the plane of that orbit. The nodes—the two points where the stream crosses the plane of Earth’s path—slide around on cycles of roughly 2,000 to 6,000 years, depending on the parent. A stream can share a constellation’s name and still have been a poor Earth-crosser for most of that constellation’s equinox age. Conversely, a stream can become dangerous, or spectacular, in an age that does not bear its name.</p>
+            <p>The Geminids make the distinction sharp. They are now the strongest annual night shower, and they radiate from Gemini, but their parent, asteroid 3200 Phaethon, seems to have shed the present stream only in the last one or two thousand years—long after the IAU Age of Gemini ended, around 4,472 BCE. Zodiac-radiant pairing tells you where in the sky to look. Nodal precession tells you whether Earth was actually flying through the debris.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>Once those two clocks are allowed to tick in the same story, the temptation is to look for the years when they briefly agree—when a constellation owns the March dawn and a coarse meteoroid stream is also at a node. The Taurid complex, from comet 2P/Encke and its relatives, is the usual suspect: published dynamical work has discussed resonant episodes around the Younger Dryas (in the IAU Age of Leo) and again in the later Neolithic, during the Age of Taurus, as well as enhanced activity in the present era, including predicted denser swarms in 2032 and 2036. Halley’s comet, which feeds the Eta Aquariids and the Orionids, and comet 109P/Swift–Tuttle, which feeds the Perseids, are sometimes drawn into the same long memory.</p>
+            <p>Ancient sky-watchers really did watch both the equinox horizon and the night’s falling stars. Modern catastrophists sometimes treat that double attention as evidence of a single recurrent disaster calendar. The leap is the joining: taking a well-measured axial clock, a well-measured nodal clock, and a handful of suggestive overlaps, and reading them as a history of world-ending fire that cultures then encoded in stone and myth. It is a powerful story. It has not earned the status of proof.</p>
+          </section>
+        </div>
+      </article>
+
+      <article class="entry" id="dates-disagree">
+        <header class="entry-head">
+          <p class="entry-kicker">IAU 1930 boundaries &nbsp;·&nbsp; Equal 30° signs &nbsp;·&nbsp; Why sources differ by centuries</p>
+          <h2>Why the years keep shifting</h2>
+        </header>
+        <div class="split">
+          <section class="panel solid">
+            <h3>Solid Ground</h3>
+            <p>The International Astronomical Union’s constellation boundaries, drawn in 1930, cut the ecliptic into unequal pieces. Virgo holds about 44°, Scorpius only about 7°, and a thirteenth constellation, Ophiuchus, occupies some 19° between Scorpius and Sagittarius. Under those boundaries, and the 25,772-year period used throughout this site, the vernal equinox entered Pisces around 83 BCE and will reach Aquarius around 2,601 CE. Other careful roundings of the same IAU edges produce nearby figures—68 BCE to 2,597 CE is a common published pair. The dates on this page are self-consistent with the Precession Clock; they are good to a few decades, not to a year.</p>
+            <p>Popular “astrological ages,” by contrast, give every sign 30°, or about 2,148 years. Those equal ages still need a starting cusp. This page anchors that cusp at the IAU Aries–Pisces boundary, so both systems agree that the Age of Pisces began around 83 BCE. They then diverge: the equal Age of Aquarius begins around 2,064 CE, more than five centuries before the IAU crossing. Other authors start the equal grid at year 1, at Hipparchus’s era, or at a sidereal ayanamsa such as Fagan–Bradley or Lahiri. Some still use a 25,920-year “Platonic” year and ages of 2,160 years. Any of those choices can move the Age of Aquarius by centuries. That is why charts disagree, and it is not a controversy about the physics of precession.</p>
+          </section>
+          <section class="panel leap">
+            <h3>The Leap</h3>
+            <p>Choose a cusp, and the calendar can be made to bless a birth, a religion, or a coming age of air and water. The Age of Pisces has been read as two fish and two millennia of Christian history; the Age of Aquarius, as a promised dawn of a different spirit. Those are cultural readings laid over a slowly moving geometry. They can be stirring, and they can be harmless, as long as the arithmetic is not asked to certify a destiny. The sky will enter Aquarius on whatever date the chosen boundary implies. What we make of that morning is a story we tell each other, not a property of the equinox.</p>
+          </section>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-brand">Stone &amp; Sky</p>
+      <p>A speculative notebook. Grounded in what we know; open about where imagination takes the wheel. Not a scientific journal. Years of closest approach, construction, and composition are approximate unless a specific date is named.</p>
+      <p class="footer-note"><a href="signal-lab.html#scorecard">Your field notebook</a> · saved only in this browser.</p>
+    </div>
+  </footer>
+</body>
+</html>

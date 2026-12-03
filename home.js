@@ -290,7 +290,8 @@
     ["Random sequences naturally contain streaks and clusters.", "What would count as a miss for a coincidence you love?", "signal-lab.html#noise"],
     ["Boltzmann and Shannon gave entropy precise meanings; Wheeler’s “It from Bit” remains a provocation, not a textbook result.", "What if accident is not a flaw in the world, but the engine that keeps a story from repeating?", "the-great-play.html#it-from-bit"],
     ["Some Aboriginal Australian oral traditions appear to recall coastal flooding more than 7,000 years ago.", "If a human memory can last that long, what else in the world’s flood literature might be history, rewritten as myth—without anyone arriving from the sky?", "the-great-play.html#garbled-memory"],
-    ["Turing asked whether a machine’s answers could be hard to tell from a human’s; Weizenbaum’s ELIZA showed how readily we project a mind onto responsive text.", "If the constraints we complain about—forgetting, feeling, mortality, having skin in the game—are what give a life its weight, what is a mirror of the collective mind for?", "the-great-play.html#ai-mirror"]
+    ["Turing asked whether a machine’s answers could be hard to tell from a human’s; Weizenbaum’s ELIZA showed how readily we project a mind onto responsive text.", "If the constraints we complain about—forgetting, feeling, mortality, having skin in the game—are what give a life its weight, what is a mirror of the collective mind for?", "the-great-play.html#ai-mirror"],
+    ["The vernal equinox has stood in Pisces since about 83 BCE and will, on IAU boundaries, until about 2,601 CE; equal 30° ages start Aquarius around 2,064 CE.", "If two honest clocks disagree by five centuries, what exactly is the Age of Aquarius a date of?", "equinox-streams.html#dates-disagree"]
   ];
 
   function initLeap() {

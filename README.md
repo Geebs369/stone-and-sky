@@ -1,13 +1,14 @@
 # Stone & Sky
 
-A v1 static notebook for monument–star alignments, impact and meteor-stream stories, and flood or sky-change traditions. Every entry in the five wings is split between **Solid Ground** (what the record supports) and **The Leap** (where imagination takes over).
+A v1 static notebook for monument–star alignments, impact and meteor-stream stories, and flood or sky-change traditions. Every entry in the six wings is split between **Solid Ground** (what the record supports) and **The Leap** (where imagination takes over).
 
 This is a speculative site, not a scientific journal. It is independent of any data-logging or live-science project.
 
 ## Pages
 
-- `index.html` — masthead, deep-time timeline, and doors into the five wings
+- `index.html` — masthead, deep-time timeline, and doors into the six wings
 - `stone-and-stars.html` — precession sky wheel; Giza, Göbekli Tepe, Stonehenge, Angkor Wat
+- `equinox-streams.html` — vernal-equinox eastern horizon years, zodiac-radiant meteor streams, and associated monuments
 - `fire-from-above.html` — Taurids, Perseids, Geminids, Leonids, Andromedids; Younger Dryas impact hypothesis, Carolina Bays, Lake Agassiz
 - `ancient-echoes.html` — Gilgamesh/Atrahasis, Genesis, Plato, yugas and Matsya, Hopi Four Worlds, Fimbulwinter
 - `the-great-play.html` — The Great Play: entropy and novelty, simulation arguments, līlā, and garbled human memory (not ancient aliens).
@@ -21,9 +22,10 @@ Bundled fonts in `fonts/` are under the SIL Open Font License (see `fonts/ATTRIB
 
 ## v2 — interactive layer
 
-Static HTML/CSS/vanilla JS, no build step. Scripts: `app.js` (shared model, dial, Field Notebook), plus `home.js`, `stars.js`, `fire.js`, `neo.js`, `echoes.js`, `lab.js`, `play.js`.
+Static HTML/CSS/vanilla JS, no build step. Scripts: `app.js` (shared model, dial, Field Notebook), plus `home.js`, `stars.js`, `equinox.js`, `fire.js`, `neo.js`, `echoes.js`, `lab.js`, `play.js`.
 
 - **Home:** hero starfield canvas, Deep-Time Scrubber (12,000 BCE–2500 CE) with era presets, Draw a Leap card.
+- **Equinox & Streams:** clickable 12-zodiac explorer with a vernal-equinox dawn horizon, meteor-stream orbit paths, monument map, IAU vs equal 30° toggle, year jump, and Great Year sweep.
 - **Stone & Stars:** Precession Sky Wheel with the Precession Clock panel (zodiac age, tilt and day-length notes), Monument Sightlines (Giza, Göbekli Tepe, Stonehenge, Angkor Wat; builder's vs modern sky).
 - **Fire from Above:** Orbit Map (JPL elements), NEO Close-Approach Tracker, Parent Body scale graphic.
 - **Ancient Echoes:** Myth Map with motif arcs and motif filters.
