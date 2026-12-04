@@ -1,0 +1,11 @@
+{
+ "ss_J2000_lon_at_10950BC": 267.36,
+ "ss_in_sagittarius_years": [
+  -13310,
+  -10880
+ ],
+ "P_single_random_asterism_and_cardinal_point_within_250yr_of_YD": 0.0144,
+ "P_any_of_4_cardinal_points": 0.0596,
+ "P_random_uniform_date_within_250yr_of_YD": 0.0227,
+ "note": "Precession: long-term model of Vondrak et al. 2011 via ERFA ltp/ltpecl. Zodiac boundaries: IAU ecliptic crossings (approx)."
+}

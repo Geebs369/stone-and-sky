@@ -1776,3 +1776,19 @@ body:has(#novelty-dial) .page-hero { padding-top: 1.5rem; padding-bottom: 0.75re
   .ic-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .ic-scroll svg { min-width: 700px; touch-action: pan-x pan-y; }
 }
+
+/* tested-it blocks and deep dives (2026-12-04) */
+.tested { margin: 0 1.3rem 1.3rem; padding: 1rem 1.2rem; border: 1px solid var(--line); border-left: 3px solid var(--gold-bright); border-radius: 10px; background: var(--bg-card); }
+.tested h3 { margin: 0 0 0.5rem; font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-bright); }
+.tested p { font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.6rem; }
+.tested img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); margin: 0.4rem 0; }
+.tested .fine { font-size: 0.8rem; color: var(--ink-dim); }
+.dives { padding: 0 0 2.2rem; position: relative; z-index: 1; }
+.dives .lab-kicker { text-align: center; font-size: 0.68rem; letter-spacing: 0.2em; margin: 0 0 0.9rem; color: var(--gold-bright); }
+.dives-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.8rem; }
+.dives-row a { display: block; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-card); color: var(--ink); text-decoration: none; }
+.dives-row a:hover { border-color: var(--gold-bright); }
+.dives-row strong { display: block; font-size: 0.95rem; margin-bottom: 0.25rem; }
+.dives-row span { display: block; font-size: 0.82rem; color: var(--ink-dim); line-height: 1.4; }
+.dives-row em { display: block; font-style: normal; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-bright); margin-top: 0.4rem; }
+@media (max-width: 600px) { .tested { margin: 0 1rem 1rem; } }
