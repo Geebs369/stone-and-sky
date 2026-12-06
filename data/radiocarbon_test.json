@@ -1,0 +1,362 @@
+{
+ "North America": {
+  "n_dates": 3209,
+  "n_bins": 1339,
+  "models": {
+   "exp": {
+    "global_p": 0.001,
+    "params": [
+     0.0001811583831701468,
+     0.33266728123540124
+    ],
+    "rmse_fit": 0.00024347760627091604,
+    "dip": {
+     "window_cal_BP": [
+      12900,
+      12000
+     ],
+     "mean_z": 1.79,
+     "obs_over_null": 1.279,
+     "p_two_sided": 0.006
+    },
+    "surge": {
+     "window_cal_BP": [
+      11700,
+      10500
+     ],
+     "mean_z": -1.23,
+     "obs_over_null": 0.905,
+     "p_two_sided": 0.021
+    },
+    "prior": {
+     "window_cal_BP": [
+      14700,
+      12900
+     ],
+     "mean_z": -0.87,
+     "obs_over_null": 0.954,
+     "p_two_sided": 0.038
+    },
+    "surge_over_dip": {
+     "obs": 1.093,
+     "null_median": 1.549,
+     "p_greater": 1.0
+    },
+    "onset_12900_12700_below_envelope_frac": 0.0
+   },
+   "logistic": {
+    "global_p": 0.001,
+    "params": [
+     0.004211144539935054,
+     0.42561571039635093,
+     7.763434128160417
+    ],
+    "rmse_fit": 0.00024162489574850398,
+    "dip": {
+     "window_cal_BP": [
+      12900,
+      12000
+     ],
+     "mean_z": 1.6,
+     "obs_over_null": 1.251,
+     "p_two_sided": 0.013
+    },
+    "surge": {
+     "window_cal_BP": [
+      11700,
+      10500
+     ],
+     "mean_z": -1.64,
+     "obs_over_null": 0.871,
+     "p_two_sided": 0.002
+    },
+    "prior": {
+     "window_cal_BP": [
+      14700,
+      12900
+     ],
+     "mean_z": -0.63,
+     "obs_over_null": 0.99,
+     "p_two_sided": 0.1219
+    },
+    "surge_over_dip": {
+     "obs": 1.093,
+     "null_median": 1.573,
+     "p_greater": 1.0
+    },
+    "onset_12900_12700_below_envelope_frac": 0.0
+   }
+  }
+ },
+ "Europe": {
+  "n_dates": 5357,
+  "n_bins": 2530,
+  "models": {
+   "exp": {
+    "global_p": 0.001,
+    "params": [
+     0.0005949420342934249,
+     0.050201691692243006
+    ],
+    "rmse_fit": 0.00021746220604063152,
+    "dip": {
+     "window_cal_BP": [
+      12900,
+      12000
+     ],
+     "mean_z": -3.04,
+     "obs_over_null": 0.87,
+     "p_two_sided": 0.001
+    },
+    "surge": {
+     "window_cal_BP": [
+      11700,
+      10500
+     ],
+     "mean_z": -2.97,
+     "obs_over_null": 0.808,
+     "p_two_sided": 0.001
+    },
+    "prior": {
+     "window_cal_BP": [
+      14700,
+      12900
+     ],
+     "mean_z": 2.6,
+     "obs_over_null": 1.243,
+     "p_two_sided": 0.001
+    },
+    "surge_over_dip": {
+     "obs": 0.991,
+     "null_median": 1.065,
+     "p_greater": 0.8771
+    },
+    "onset_12900_12700_below_envelope_frac": 0.0
+   },
+   "logistic": {
+    "global_p": 0.001,
+    "params": [
+     0.000757659754521961,
+     2.346639326309299,
+     0.206482519326823
+    ],
+    "rmse_fit": 0.00020527200269814742,
+    "dip": {
+     "window_cal_BP": [
+      12900,
+      12000
+     ],
+     "mean_z": -3.73,
+     "obs_over_null": 0.823,
+     "p_two_sided": 0.001
+    },
+    "surge": {
+     "window_cal_BP": [
+      11700,
+      10500
+     ],
+     "mean_z": -2.89,
+     "obs_over_null": 0.815,
+     "p_two_sided": 0.001
+    },
+    "prior": {
+     "window_cal_BP": [
+      14700,
+      12900
+     ],
+     "mean_z": 1.12,
+     "obs_over_null": 1.122,
+     "p_two_sided": 0.004
+    },
+    "surge_over_dip": {
+     "obs": 0.991,
+     "null_median": 0.998,
+     "p_greater": 0.5405
+    },
+    "onset_12900_12700_below_envelope_frac": 0.0
+   }
+  }
+ },
+ "SW Asia": {
+  "n_dates": 2463,
+  "n_bins": 437,
+  "models": {
+   "exp": {
+    "global_p": 0.036,
+    "params": [
+     0.00013938932697962498,
+     0.3879285987367869
+    ],
+    "rmse_fit": 0.00021394243848084303,
+    "dip": {
+     "window_cal_BP": [
+      12900,
+      12000
+     ],
+     "mean_z": 0.03,
+     "obs_over_null": 1.034,
+     "p_two_sided": 0.974
+    },
+    "surge": {
+     "window_cal_BP": [
+      11700,
+      10500
+     ],
+     "mean_z": 0.47,
+     "obs_over_null": 1.085,
+     "p_two_sided": 0.3816
+    },
+    "prior": {
+     "window_cal_BP": [
+      14700,
+      12900
+     ],
+     "mean_z": -1.04,
+     "obs_over_null": 0.714,
+     "p_two_sided": 0.014
+    },
+    "surge_over_dip": {
+     "obs": 1.737,
+     "null_median": 1.667,
+     "p_greater": 0.3906
+    },
+    "onset_12900_12700_below_envelope_frac": 0.0
+   },
+   "logistic": {
+    "global_p": 0.0509,
+    "params": [
+     0.0026956901673997435,
+     0.6499743723851465,
+     5.667085638445466
+    ],
+    "rmse_fit": 0.00019995937940944534,
+    "dip": {
+     "window_cal_BP": [
+      12900,
+      12000
+     ],
+     "mean_z": -0.06,
+     "obs_over_null": 1.017,
+     "p_two_sided": 0.9251
+    },
+    "surge": {
+     "window_cal_BP": [
+      11700,
+      10500
+     ],
+     "mean_z": -0.25,
+     "obs_over_null": 0.98,
+     "p_two_sided": 0.6364
+    },
+    "prior": {
+     "window_cal_BP": [
+      14700,
+      12900
+     ],
+     "mean_z": -0.29,
+     "obs_over_null": 0.874,
+     "p_two_sided": 0.5035
+    },
+    "surge_over_dip": {
+     "obs": 1.737,
+     "null_median": 1.804,
+     "p_greater": 0.6114
+    },
+    "onset_12900_12700_below_envelope_frac": 0.0
+   }
+  }
+ },
+ "PPN_sites": {
+  "Abu Hureyra": {
+   "n": 60,
+   "cal_BP_median_range": [
+    8125.0,
+    13035.0
+   ]
+  },
+  "Ain Mallaha": {
+   "n": 4,
+   "cal_BP_median_range": [
+    9705.0,
+    12530.0
+   ]
+  },
+  "G\u00f6bekli Tepe": {
+   "n": 33,
+   "cal_BP_median_range": [
+    7990.0,
+    11450.0
+   ]
+  },
+  "Hallan \u00c7emi Tepesi": {
+   "n": 34,
+   "cal_BP_median_range": [
+    10820.0,
+    12495.0
+   ]
+  },
+  "Hayonim Cave": {
+   "n": 2,
+   "cal_BP_median_range": [
+    13915.0,
+    14495.0
+   ]
+  },
+  "Hayonim Terrace": {
+   "n": 9,
+   "cal_BP_median_range": [
+    10965.0,
+    13790.0
+   ]
+  },
+  "Jerf el Ahmar": {
+   "n": 21,
+   "cal_BP_median_range": [
+    10225.0,
+    12620.0
+   ]
+  },
+  "Jericho": {
+   "n": 47,
+   "cal_BP_median_range": [
+    8115.0,
+    13070.0
+   ]
+  },
+  "K\u00f6rtik Tepe": {
+   "n": 31,
+   "cal_BP_median_range": [
+    9400.0,
+    12165.0
+   ]
+  },
+  "Mureybet": {
+   "n": 41,
+   "cal_BP_median_range": [
+    9500.0,
+    12525.0
+   ]
+  },
+  "Nevali \u00c7ori": {
+   "n": 16,
+   "cal_BP_median_range": [
+    9180.0,
+    10455.0
+   ]
+  },
+  "Tell Qaramel": {
+   "n": 42,
+   "cal_BP_median_range": [
+    8180.0,
+    13300.0
+   ]
+  },
+  "Wadi Faynan 16": {
+   "n": 27,
+   "cal_BP_median_range": [
+    10290.0,
+    13685.0
+   ]
+  }
+ }
+}
