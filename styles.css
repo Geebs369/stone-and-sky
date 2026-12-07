@@ -1792,3 +1792,174 @@ body:has(#novelty-dial) .page-hero { padding-top: 1.5rem; padding-bottom: 0.75re
 .dives-row span { display: block; font-size: 0.82rem; color: var(--ink-dim); line-height: 1.4; }
 .dives-row em { display: block; font-style: normal; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-bright); margin-top: 0.4rem; }
 @media (max-width: 600px) { .tested { margin: 0 1rem 1rem; } }
+
+/* statue-symmetry study (2026-12-06) */
+.study-crumb {
+  font-size: 0.82rem;
+  color: var(--ink-dim);
+  margin: 0 0 0.85rem;
+}
+.study-crumb a { color: var(--gold); }
+.study-lede {
+  font-size: 1.18rem;
+  line-height: 1.55;
+  max-width: 48rem;
+}
+.study-article h2 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 2rem;
+  letter-spacing: 0.02em;
+  color: var(--gold-bright);
+  margin: 2.1rem 0 0.8rem;
+}
+.study-article h2:first-child { margin-top: 0.4rem; }
+.study-article .entry > p,
+.study-prose {
+  font-size: 1.02rem;
+  line-height: 1.62;
+  margin: 0 0 0.85rem;
+  max-width: 48rem;
+}
+.study-article .entry > p a,
+.study-prose a,
+.study-sources a,
+.study-fig figcaption a { color: var(--gold); }
+.study-quote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.95rem 1.15rem;
+  border-left: 3px solid var(--gold-bright);
+  background: var(--bg-card);
+  border-radius: 0 10px 10px 0;
+  max-width: 48rem;
+}
+.study-quote p {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  line-height: 1.4;
+  color: var(--ink);
+  margin: 0;
+}
+.study-quote cite {
+  display: block;
+  margin-top: 0.55rem;
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+  letter-spacing: 0.02em;
+}
+.study-fig {
+  margin: 1.15rem 0 1.5rem;
+}
+.study-fig img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #f7f4ee;
+}
+.study-fig figcaption {
+  font-size: 0.85rem;
+  color: var(--ink-dim);
+  margin-top: 0.5rem;
+  line-height: 1.5;
+  max-width: 48rem;
+}
+.study-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0.8rem 0 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-card);
+}
+.study-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  min-width: 40rem;
+}
+.study-table th,
+.study-table td {
+  padding: 0.5rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+  vertical-align: top;
+}
+.study-table th:first-child,
+.study-table td:first-child {
+  text-align: left;
+  white-space: normal;
+  min-width: 11.5rem;
+}
+.study-table thead th {
+  color: var(--gold-bright);
+  font-weight: 600;
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  background: rgba(8, 12, 20, 0.45);
+}
+.study-table tbody tr:last-child th,
+.study-table tbody tr:last-child td { border-bottom: 0; }
+.study-table tr.is-ram td { background: rgba(179, 54, 31, 0.12); }
+.study-table .obj-sub {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--ink-dim);
+  font-weight: 400;
+  margin-top: 0.12rem;
+}
+.study-table-note,
+.study-swipe {
+  color: var(--ink-dim);
+  font-size: 0.82rem;
+  margin: 0.45rem 0 1.1rem;
+  max-width: 48rem;
+}
+.study-swipe { display: none; }
+.study-sources,
+.study-sources ul { margin: 0; padding: 0; list-style: none; max-width: 48rem; }
+.study-sources li {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 0.65rem;
+  padding-left: 1rem;
+  position: relative;
+}
+.study-sources li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+}
+.study-fine {
+  font-size: 0.82rem;
+  color: var(--ink-dim);
+  margin-top: 1.6rem;
+  max-width: 48rem;
+}
+@media (max-width: 880px) {
+  .study-swipe { display: block; }
+  .study-table th:first-child,
+  .study-table td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 8.6rem;
+    max-width: 10.2rem;
+    background: var(--bg-card);
+    box-shadow: 6px 0 8px -6px rgba(0,0,0,0.55);
+  }
+  .study-table thead th:first-child { background: #101720; }
+  .study-table tr.is-ram td:first-child { background: #2a1816; }
+
+  .study-article h2 { font-size: 1.65rem; }
+  .study-lede { font-size: 1.08rem; }
+}
+@media (max-width: 520px) {
+  .study-quote p { font-size: 1.12rem; }
+  .study-table { font-size: 0.8rem; }
+}

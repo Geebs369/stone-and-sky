@@ -8,6 +8,7 @@ This is a speculative site, not a scientific journal. It is independent of any d
 
 - `index.html` — masthead, deep-time timeline, and doors into the six wings
 - `stone-and-stars.html` — precession sky wheel; Giza, Göbekli Tepe, Stonehenge, Angkor Wat
+- `statue-symmetry.html` — 3-D test of facial symmetry on Egyptian, Roman and modern portrait heads, including Christopher Dunn’s claim about granite Ramesses II statues
 - `equinox-streams.html` — vernal-equinox eastern horizon years, zodiac-radiant meteor streams, and associated monuments
 - `fire-from-above.html` — Taurids, Perseids, Geminids, Leonids, Andromedids; Younger Dryas impact hypothesis, Carolina Bays, Lake Agassiz
 - `ancient-echoes.html` — Gilgamesh/Atrahasis, Genesis, Plato, yugas and Matsya, Hopi Four Worlds, Fimbulwinter
