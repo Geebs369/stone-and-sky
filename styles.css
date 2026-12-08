@@ -1963,3 +1963,18 @@ body:has(#novelty-dial) .page-hero { padding-top: 1.5rem; padding-bottom: 0.75re
   .study-quote p { font-size: 1.12rem; }
   .study-table { font-size: 0.8rem; }
 }
+
+/* Moved studies from RealAether (2026-12-07): Catastrophe Engine, Lake Agassiz write-up, simulation tests */
+.tested h4.moved-h,
+.study-article h4.moved-h { font-family: var(--font-serif); font-weight: 600; font-size: 1.22rem; color: var(--gold-bright); margin: 1.2rem 0 0.45rem; }
+.study-article .ce-table td, .study-article .ce-table th,
+.tested .study-table.ce-table td, .tested .study-table.ce-table th { text-align: left; white-space: normal; }
+.tested .study-table.ce-table { min-width: 32rem; }
+.tested .study-fig { margin: 0.8rem 0 1rem; }
+.tested .study-fig img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); background: #f7f4ee; }
+.tested .study-fig figcaption { font-size: 0.82rem; color: var(--ink-dim); margin-top: 0.45rem; line-height: 1.5; }
+.tested ol.ag-cites { margin: 0.4rem 0 0.8rem; padding-left: 1.4rem; }
+.tested ol.ag-cites li { font-size: 0.88rem; line-height: 1.5; margin: 0 0 0.45rem; }
+.tested > p, .tested > ul { font-size: 0.95rem; line-height: 1.55; }
+.tested > ul { padding-left: 1.2rem; }
+.tested > ul li { margin: 0.4rem 0; }
